@@ -177,3 +177,16 @@ The five colours of prayer flags stand for the elements. Red is fire and yellow 
 - upper: Ugyen Tenzin
 - nest: Raul Taciu
 - nest2: Raul Taciu
+
+## Landmark cards in the real Paro valley
+
+- Paro International Airport: https://en.wikipedia.org/wiki/Paro_International_Airport
+- Rinpung Dzong: https://en.wikipedia.org/wiki/Rinpung_Dzong and https://www.lonelyplanet.com/points-of-interest/paro-dzong/449123
+- Ta Dzong: https://nationalmuseum.gov.bt/national-museum-at-a-glance
+- Nyamai Zam: https://www.lonelyplanet.com/points-of-interest/nyamai-zam/1371120
+- Dumtseg Lhakhang: https://en.wikipedia.org/wiki/Jangtsa_Dumtseg_Lhakhang
+- Zuri Dzong: https://www.lonelyplanet.com/points-of-interest/zuri-dzong/1371021
+- Tiger's Nest: https://en.wikipedia.org/wiki/Paro_Taktsang
+- Kyichu Lhakhang: https://en.wikipedia.org/wiki/Kyichu_Lhakhang
+- Drukgyel Dzong: https://whc.unesco.org/en/tentativelists/5694
+- Jomolhari: https://en.wikipedia.org/wiki/Jomolhari
