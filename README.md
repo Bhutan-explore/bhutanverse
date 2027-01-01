@@ -1,6 +1,6 @@
 # Bhutanverse
 
-A browser game by Druk Asia. Start at Paro Airport and walk or cycle through the real Paro valley. Every game, shop and person is out in it, and a drone shows the view from above.
+A browser game by Druk Asia. Start at Paro Airport and walk or cycle through the real Paro valley. Every game, shop and person is out in it, with horses to ride, a Paro festival, and a drone for the view from above. Settings has a choice of camera: see your character, or look through their eyes.
 
 - `index.html`: the game
 - `a/` and `v/`: the places and the valley map, loaded when they are needed
